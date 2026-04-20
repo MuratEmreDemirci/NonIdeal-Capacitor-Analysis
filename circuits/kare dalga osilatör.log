@@ -1,0 +1,24 @@
+LTspice 24.1.4 for Windows
+Circuit: C:\Users\emred\OneDrive\Masaüstü\Yeni klasör\ED2- Laboratuvar\deneyler\tasarım deneyi\kare dalga osilatör.net
+Start Time: Mon Jun 30 00:11:42 2025
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+C:\Users\emred\OneDrive\Masaüstü\Yeni klasör\ED2- Laboratuvar\deneyler\tasarım deneyi\kare dalga osilatör.net(8): Limiting rise time to 0.00025.
+
+V1 N001 0 PULSE(0 1 0 0 0 2.5m 5m)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\emred\OneDrive\Masaüstü\Yeni klasör\ED2- Laboratuvar\deneyler\tasarım deneyi\kare dalga osilatör.net(8): Limiting fall time to 0.00025.
+
+V1 N001 0 PULSE(0 1 0 0 0 2.5m 5m)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.113 seconds.
+
+Files loaded:
+C:\Users\emred\OneDrive\Masaüstü\Yeni klasör\ED2- Laboratuvar\deneyler\tasarım deneyi\kare dalga osilatör.net
+C:\Users\emred\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\emred\AppData\Local\LTspice\lib\sub\UniversalOpAmp1.lib
+
